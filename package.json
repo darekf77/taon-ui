@@ -1,6 +1,6 @@
 {
   "name": "taon-ui",
-  "version": "21.0.91",
+  "version": "21.0.92",
   "scripts": {
     "taon init": "taon init",
     "taon start": "taon start",
